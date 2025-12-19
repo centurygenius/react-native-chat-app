@@ -6,8 +6,22 @@ const styles = StyleSheet.create({
     alignItems: "center",
     padding: 20,
   },
+  title:{
+    marginTop: 10,
+    paddingVertical: 15,
+    fontSize: 28,
+    fontWeight: "bold",
+  },
+  descriptionText: {
+      textAlign: "center",
+      marginTop: 10,
+      marginBottom: 20,
+      fontSize: 16,
+      color: "gray",
+      textDecorationStyle: "italic",
+  },
   text: {
-    marginTop: 130,
+    marginTop: 10,
     paddingVertical: 15,
     fontSize: 24,
     fontWeight: "bold",

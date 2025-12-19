@@ -2,7 +2,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import * as Crypto from "expo-crypto";
 import { router } from "expo-router";
 import { useState } from "react";
-import { Alert, Pressable, Text, TextInput } from "react-native";
+import { Alert, Image, Pressable, Text, TextInput } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import styles from "./styles";
 
@@ -65,6 +65,9 @@ export default function Index() {
     <SafeAreaView
       style={styles.container}
     >
+      <Text style={styles.title}>Welcome to ChatApp</Text>
+      <Text style={styles.descriptionText}>How it works - Register, login and start chatting</Text>
+      <Image source={require('../assets/images/chat-image.jpg')} style={styles.logo} />
       <Text style={styles.text}>Register</Text>
       <TextInput
         style={styles.textInput}
